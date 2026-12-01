@@ -1,0 +1,119 @@
+{
+ "_note": "Example size charts. Measurements in cm, garment laid flat. After editing run: python3 tools/size_charts.py",
+ "charts": [
+  {
+   "store": "Example Store",
+   "model": "Basic tee",
+   "color": "#0984e3",
+   "kind": "tshirt",
+   "selected": "M",
+   "columns": [
+    "Length",
+    "Chest width",
+    "Sleeve"
+   ],
+   "rows": [
+    [
+     "S",
+     68,
+     52,
+     21
+    ],
+    [
+     "M",
+     70,
+     54,
+     22
+    ],
+    [
+     "L",
+     72,
+     56,
+     23
+    ],
+    [
+     "XL",
+     74,
+     58,
+     24
+    ]
+   ]
+  },
+  {
+   "store": "Sample Co.",
+   "model": "Baggy joggers",
+   "color": "#27ae60",
+   "kind": "bottoms",
+   "selected": "S",
+   "columns": [
+    "Length",
+    "Hip",
+    "Waist",
+    "Thigh",
+    "Hem"
+   ],
+   "rows": [
+    [
+     "S",
+     102,
+     60,
+     34,
+     36,
+     26
+    ],
+    [
+     "M",
+     104,
+     62,
+     36,
+     37,
+     27
+    ],
+    [
+     "L",
+     106,
+     64,
+     38,
+     38,
+     28
+    ]
+   ]
+  },
+  {
+   "store": "Sample Co.",
+   "model": "Half-zip sweatshirt",
+   "color": "#8e6e53",
+   "kind": "hoodie",
+   "selected": "M",
+   "columns": [
+    "Length",
+    "Chest width",
+    "Sleeve",
+    "Hem rib"
+   ],
+   "rows": [
+    [
+     "S",
+     66,
+     58,
+     60,
+     50
+    ],
+    [
+     "M",
+     68,
+     60,
+     61,
+     52
+    ],
+    [
+     "L",
+     70,
+     62,
+     62,
+     54
+    ]
+   ]
+  }
+ ]
+}

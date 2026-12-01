@@ -1,0 +1,10 @@
+# Keep real personal data out of git. Copy the *.example files and work on the copies.
+wardrobe/photos/*
+!wardrobe/photos/.gitkeep
+wardrobe/wishlist/*
+!wardrobe/wishlist/.gitkeep
+*.local.md
+app.local.md
+.env
+graphify-out/
+__pycache__/

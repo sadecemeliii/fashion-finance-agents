@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "CronCreate",
+      "ScheduleWakeup",
+      "RemoteTrigger",
+      "mcp__claude-code-remote__create_trigger",
+      "mcp__claude-code-remote__send_later",
+      "mcp__claude-code-remote__fire_trigger"
+    ]
+  }
+}
